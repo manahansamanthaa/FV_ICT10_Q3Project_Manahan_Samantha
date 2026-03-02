@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>List of Players</title>
+    <style>
+    .container2 {
+        background: white;
+        padding: 40px;
+        width: 600px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        margin: 100px auto;
+    }
+    body{
+        background-color: #F0FFDF;
+    }
+    nav {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;            
+        padding: 10px 30px;
+        background-color: #A8DF8E;      
+        color: white;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .nav-left {
+        display: flex;
+        align-items: center;
+    }
+    .nav-left a {
+        color: black;
+        text-decoration: none;
+        margin-left: 15px;
+        font-weight: 500;
+        border: 2px solid black;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+    .nav-right {
+        display: flex;
+        align-items: center;
+    }
+    .nav-right input {
+        padding: 6px 10px;
+        border-radius: 5px;
+        border: none;
+        margin-right: 10px;
+        outline: none;
+    }
+    .nav-right button {
+        padding: 6px 12px;
+        border-radius: 5px;
+        border: none;
+        background-color: #f0fa96;
+        color: black;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .nav-right button:hover {
+        background-color: #e6e669;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background-color: #FFAAB8;
+        color: black;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        background-color: #FFD8DF;
+    }
+    </style>
+   
+<body>
+     <nav>
+  <div class="nav-left">
+    <a href="createaccount.html">Create Account</a>
+    <a href="teamchecker.html">Check your Team</a>
+    </div>
+</nav>
+    <div class="container2">
+    <h2>List of Players</h2>
+    <button type="button" py-click="show_names">Click to show</button>
+
+    <div id="output"></div>
+    </div>
+
+    <py-script src="listofplayers.py"></py-script>
+</body>
+</html>

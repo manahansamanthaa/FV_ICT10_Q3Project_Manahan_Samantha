@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Checker</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #F0FFDF;
+        }
+        .container {
+            background: #F0FFDF;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 0 13px #000000;
+            max-width: 600px;
+            margin: 100px auto;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        h2 {
+            font-size: 1.2em;
+        }
+        h3 {
+            font-size: 1.2em;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;            
+            padding: 10px 30px;
+            background-color: #A8DF8E;      
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .nav-left {
+            display: flex;
+            align-items: center;
+        }
+        .nav-left a {
+            color: black;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: 500;
+            border: 2px solid black;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+        }
+        .nav-right input {
+            padding: 6px 10px;
+            border-radius: 5px;
+            border: none;
+            margin-right: 10px;
+            outline: none;
+        }
+        .nav-right button {
+            padding: 6px 12px;
+            border-radius: 5px;
+            border: none;
+            background-color: #f0fa96;
+            color: black;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .nav-right button:hover {
+            background-color: #e6e669;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background-color: #FFAAB8;
+            color: black;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #FFD8DF;
+        }
+   
+    </style>    
+</head>
+<body>
+     <nav>
+    <div class="nav-left">
+        <a href="listofplayers.html">List of Players</a>
+        <a href="createaccount.html">Create Your Account</a>
+    </div>
+    </nav>
+<div class="container">
+    <h1>Team Checker</h1>
+    <h2>Are you done with your online registration?</h2>
+    <form id="orderForm">
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="registration" value="yes" id="reg_yes">
+            <label class="form-check-label" for="reg_yes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="registration" value="no" id="reg_no">
+            <label class="form-check-label" for="reg_no">No</label>
+        </div>
+        <h3>Do you have the medical clearance from the clinic?</h3>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="medical_clearance" value="yes" id="med_yes">
+            <label class="form-check-label" for="med_yes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="medical_clearance" value="no" id="med_no">
+            <label class="form-check-label" for="med_no">No</label>
+        </div>
+        <br>
+       <label for="grade_section">Grade & Section: (Note: Please enter grade 10 sections only, example: 10 - Emerald)</label><br>
+            <br>
+            <input type="text" id="grade_section" placeholder="Type here..." required>
+            <br><br>
+</select>
+    <button type="button" py-click="show_team">Submit</button>
+         <div id="output"></div>
+    </div>
+    </form>
+    <py-script src="teamchecker.py"></py-script>
+</body>
+</html>
